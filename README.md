@@ -23,8 +23,8 @@ This project performs exploratory data analysis on Netflix movie data to underst
 
 ## Results
 
-- Most frequent movie duration: `XX` minutes
-- Short action movies: `XX`
+- Most frequent movie duration: `94` minutes
+- Short action movies: `7`
 
 ## Project Source
 
